@@ -3,18 +3,14 @@
 </p>
 
 <p align="center">
-  <a href="https://scripttactics.com/blog"><img src="https://img.shields.io/badge/Read_the_guides-9be37c?style=for-the-badge" alt="Read the guides"></a>
-  <a href="https://www.youtube.com/@Script_Tactics"><img src="https://img.shields.io/badge/Watch_on_YouTube-30362a?style=for-the-badge&logo=youtube&logoColor=9be37c" alt="Watch on YouTube"></a>
-  <a href="https://www.patreon.com/script_tactics"><img src="https://img.shields.io/endpoint.svg?url=https%3A%2F%2Fshieldsio-patreon.vercel.app%2Fapi%3Fusername%3Dscript_tactics%26type%3Dpatrons&style=for-the-badge&logoColor=9be37c&labelColor=14180f&color=30362a" alt="Support on Patreon"></a>
-  <a href="https://github.com/ScriptTactics"><img src="https://img.shields.io/github/stars/ScriptTactics?style=for-the-badge&logo=github&logoColor=9be37c&label=Stars&labelColor=14180f&color=30362a" alt="GitHub stars"></a>
-  <a href="https://github.com/ScriptTactics"><img src="https://img.shields.io/github/followers/ScriptTactics?style=for-the-badge&logo=github&logoColor=9be37c&label=Followers&labelColor=14180f&color=30362a" alt="GitHub followers"></a>
+  <b><a href="https://scripttactics.com/blog">Guides</a></b> &nbsp;·&nbsp;
+  <b><a href="https://www.youtube.com/@Script_Tactics">YouTube</a></b> &nbsp;·&nbsp;
+  <b><a href="https://www.patreon.com/script_tactics">Patreon</a></b>
 </p>
 
 Build networks and communications systems you understand, control and can operate anywhere.
 
-| Self-hosted | Offline-ready | Project-driven | Know the why |
-| :-- | :-- | :-- | :-- |
-| Your hardware, your data | Built to work without the internet | Every guide starts as a real project | Understand it, fix it, adapt it |
+**Self-hosted** · **Offline-ready** · **Project-driven** · **Know the why**
 
 ## `_>` What I build
 
@@ -24,9 +20,15 @@ Build networks and communications systems you understand, control and can operat
 
 ## `_>` Featured guides
 
-| [![Field rack](https://raw.githubusercontent.com/ScriptTactics/.github/main/profile/field-rack.jpg)](https://scripttactics.com/self-hosted/portable-10-inch-field-rack/) | [![TAK Server on Rocky Linux](https://raw.githubusercontent.com/ScriptTactics/.github/main/profile/tak-rocky-linux.jpg)](https://scripttactics.com/self-hosted/tak-server-rocky-linux-9/) | [![ATAK offline maps](https://raw.githubusercontent.com/ScriptTactics/.github/main/profile/atak-offline-maps.jpg)](https://scripttactics.com/self-hosted/atak-offline-maps/) |
-| :-- | :-- | :-- |
-| [Portable 10-Inch Field Rack with TAK and OpenMANET](https://scripttactics.com/self-hosted/portable-10-inch-field-rack/) | [TAK Server 5.8 on Rocky Linux 9](https://scripttactics.com/self-hosted/tak-server-rocky-linux-9/) | [Hosting Offline Maps for ATAK with TileServer GL](https://scripttactics.com/self-hosted/atak-offline-maps/) |
+<p>
+  <a href="https://scripttactics.com/self-hosted/portable-10-inch-field-rack/"><img src="https://raw.githubusercontent.com/ScriptTactics/.github/main/profile/field-rack.jpg" width="32%" alt="Portable 10-Inch Field Rack with TAK and OpenMANET"></a>
+  <a href="https://scripttactics.com/self-hosted/tak-server-rocky-linux-9/"><img src="https://raw.githubusercontent.com/ScriptTactics/.github/main/profile/tak-rocky-linux.jpg" width="32%" alt="TAK Server 5.8 on Rocky Linux 9"></a>
+  <a href="https://scripttactics.com/self-hosted/atak-offline-maps/"><img src="https://raw.githubusercontent.com/ScriptTactics/.github/main/profile/atak-offline-maps.jpg" width="32%" alt="Hosting Offline Maps for ATAK with TileServer GL"></a>
+</p>
+
+- [Portable 10-Inch Field Rack with TAK and OpenMANET](https://scripttactics.com/self-hosted/portable-10-inch-field-rack/)
+- [TAK Server 5.8 on Rocky Linux 9](https://scripttactics.com/self-hosted/tak-server-rocky-linux-9/)
+- [Hosting Offline Maps for ATAK with TileServer GL](https://scripttactics.com/self-hosted/atak-offline-maps/)
 
 **[All guides](https://scripttactics.com/blog)**
 
