@@ -1,29 +1,45 @@
-<h1 align="center"><a><img src="https://github.com/ScriptTactics/.github/assets/32745243/2c036a43-1ada-4d7d-be36-49f21bd3ee6d"></h1>
-<h3 align="center">Creating a more resilient and knowledgeable world.</h3>
+<p align="center">
+  <a href="https://scripttactics.com"><img src="https://raw.githubusercontent.com/ScriptTactics/.github/main/profile/banner.jpg" alt="Script Tactics: Own your network. Practical networking, security and field systems."></a>
+</p>
 
-<div id="badges" align="center">
-  <a href="patreon-url">
-   <a href="https://patreon.com/script_tactics"><img src="https://img.shields.io/endpoint.svg?url=https%3A%2F%2Fshieldsio-patreon.vercel.app%2Fapi%3Fusername%3Dscript_tactics%26type%3Dpatrons&style=for-the-badge" alt="Support me on Patreon" /></a>
-    <a href="https://www.youtube.com/@Script_Tactics"><img src="https://img.shields.io/youtube/channel/subscribers/UCK1-9j-y2C8nd83gqXEx4qA?logo=youtube&logoColor=E05D44&style=for-the-badge&label=YouTube" alt="YouTube Subscribers"/></a>
-    <a href="https://github.com/ScriptTactics"><img src="https://img.shields.io/github/stars/ScriptTactics?logo=github&style=for-the-badge" alt="GitHub Stars"/></a>
-    <a href="https://github.com/ScriptTactics"><img src="https://img.shields.io/github/followers/ScriptTactics?logo=GitHub&style=for-the-badge" alt="GitHub Followers"/></a>
-  </a>
-</div>
+<p align="center">
+  <a href="https://scripttactics.com/blog"><img src="https://img.shields.io/badge/Read_the_guides-9be37c?style=for-the-badge" alt="Read the guides"></a>
+  <a href="https://www.youtube.com/@Script_Tactics"><img src="https://img.shields.io/badge/Watch_on_YouTube-30362a?style=for-the-badge&logo=youtube&logoColor=9be37c" alt="Watch on YouTube"></a>
+  <a href="https://www.patreon.com/script_tactics"><img src="https://img.shields.io/endpoint.svg?url=https%3A%2F%2Fshieldsio-patreon.vercel.app%2Fapi%3Fusername%3Dscript_tactics%26type%3Dpatrons&style=for-the-badge&logoColor=9be37c&labelColor=14180f&color=30362a" alt="Support on Patreon"></a>
+  <a href="https://github.com/ScriptTactics"><img src="https://img.shields.io/github/stars/ScriptTactics?style=for-the-badge&logo=github&logoColor=9be37c&label=Stars&labelColor=14180f&color=30362a" alt="GitHub stars"></a>
+  <a href="https://github.com/ScriptTactics"><img src="https://img.shields.io/github/followers/ScriptTactics?style=for-the-badge&logo=github&logoColor=9be37c&label=Followers&labelColor=14180f&color=30362a" alt="GitHub followers"></a>
+</p>
 
-# About
-Script Tactics was founded under the premise that knowledge is the most powerful thing in the world. Teaching and guiding others is something we strive to do here. Our main focus is on technology, specifically programming and information technology. When society leverages programming and I.T the benefits to mankind are immeasurable.
+Build networks and communications systems you understand, control and can operate anywhere.
 
+| Self-hosted | Offline-ready | Project-driven | Know the why |
+| :-- | :-- | :-- | :-- |
+| Your hardware, your data | Built to work without the internet | Every guide starts as a real project | Understand it, fix it, adapt it |
 
+## `_>` What I build
 
-# Repos
-  
-[![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=ScriptTactics&repo=tak-server-rpm-installer&theme=transparent)](https://github.com/ScriptTactics/tak-server-rpm-installer)
-[![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=ScriptTactics&theme=transparent&repo=ScriptTactics.github.io)](https://github.com/ScriptTactics/ScriptTactics.github.io)
-[![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=ScriptTactics&repo=Meshtastic-Android&theme=transparent)](https://github.com/ScriptTactics/Meshtastic-Android)
-[![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=ScriptTactics&repo=Game-News&theme=transparent)](https://github.com/ScriptTactics/Game-News)
-[![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=ScriptTactics&repo=Discord-ChatGPT&theme=transparent)](https://github.com/ScriptTactics/Discord-ChatGPT)
-[![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=ScriptTactics&repo=FreeTAKServer-RaspberyPi-Install&theme=transparent)](https://github.com/ScriptTactics/FreeTAKServer-RaspberyPi-Install)
-  
----
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://developer.android.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="40" height="40"/> </a> <a href="https://angular.io" target="_blank" rel="noreferrer"> <img src="https://angular.io/assets/images/logos/angular/angular.svg" alt="angular" width="40" height="40"/> </a> <a href="https://azure.microsoft.com/en-in/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="azure" width="40" height="40"/> </a> <a href="https://www.gnu.org/software/bash/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/gnu_bash/gnu_bash-icon.svg" alt="bash" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cs/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="csharp" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.jenkins.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="jenkins" width="40" height="40"/> </a> <a href="https://kotlinlang.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/kotlinlang/kotlinlang-icon.svg" alt="kotlin" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://www.selenium.dev" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/detain/svg-logos/780f25886640cef088af994181646db2f6b1a3f8/svg/selenium-logo.svg" alt="selenium" width="40" height="40"/> </a> <a href="https://spring.io/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/springio/springio-icon.svg" alt="spring" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> </p>
+- **Private networks:** Self-hosted infrastructure for offline, air-gapped and portable deployments.
+- **Situational awareness:** TAK Server and ATAK deployments, custom data streams and portable systems built around the Raspberry Pi.
+- **Mesh networking:** Off-grid communications with [OpenMANET](https://openmanet.github.io/docs/) and Wi-Fi HaLow radios.
+
+## `_>` Featured guides
+
+| [![Field rack](https://raw.githubusercontent.com/ScriptTactics/.github/main/profile/field-rack.jpg)](https://scripttactics.com/self-hosted/portable-10-inch-field-rack/) | [![TAK Server on Rocky Linux](https://raw.githubusercontent.com/ScriptTactics/.github/main/profile/tak-rocky-linux.jpg)](https://scripttactics.com/self-hosted/tak-server-rocky-linux-9/) | [![ATAK offline maps](https://raw.githubusercontent.com/ScriptTactics/.github/main/profile/atak-offline-maps.jpg)](https://scripttactics.com/self-hosted/atak-offline-maps/) |
+| :-- | :-- | :-- |
+| [Portable 10-Inch Field Rack with TAK and OpenMANET](https://scripttactics.com/self-hosted/portable-10-inch-field-rack/) | [TAK Server 5.8 on Rocky Linux 9](https://scripttactics.com/self-hosted/tak-server-rocky-linux-9/) | [Hosting Offline Maps for ATAK with TileServer GL](https://scripttactics.com/self-hosted/atak-offline-maps/) |
+
+**[All guides](https://scripttactics.com/blog)**
+
+## `_>` Repositories
+
+| Repository | Function |
+| :-- | :-- |
+| [AngryOxide-Scripts](https://github.com/ScriptTactics/AngryOxide-Scripts) | Install and configure AngryOxide |
+| [FreeTAKServer-RaspberyPi-Install](https://github.com/ScriptTactics/FreeTAKServer-RaspberyPi-Install) | Install FreeTAKServer on a Raspberry Pi with Ubuntu |
+| [PineappleMk7-Scripts](https://github.com/ScriptTactics/PineappleMk7-Scripts) | Scripts for the WiFi Pineapple Mark VII |
+| [ATAK-CoT-Converters](https://github.com/ScriptTactics/ATAK-CoT-Converters) | Convert data streams and files into TAK-compatible XML |
+| [tak-server-rpm-installer](https://github.com/ScriptTactics/tak-server-rpm-installer) | Install TAK Server from an RPM |
+
+## `_>` Languages and tools
+
+`Android` `Angular` `Azure` `Bash` `C#` `Docker` `Git` `HTML5` `Java` `JavaScript` `Jenkins` `Kotlin` `Linux` `Node.js` `Postman` `Python` `Selenium` `Spring` `TypeScript`
