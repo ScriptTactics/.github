@@ -1,47 +1,25 @@
-<p align="center">
-  <a href="https://scripttactics.com"><img src="https://raw.githubusercontent.com/ScriptTactics/.github/main/profile/banner.jpg" alt="Script Tactics: Own your network. Practical networking, security and field systems."></a>
-</p>
+<a href="https://scripttactics.com"><img src="https://raw.githubusercontent.com/ScriptTactics/.github/main/profile/banner.jpg" width="100%" alt="Script Tactics — Own your network. Practical networking, security and field systems."></a>
 
-<p align="center">
-  <b><a href="https://scripttactics.com/blog">Guides</a></b> &nbsp;·&nbsp;
-  <b><a href="https://www.youtube.com/@Script_Tactics">YouTube</a></b> &nbsp;·&nbsp;
-  <b><a href="https://www.patreon.com/script_tactics">Patreon</a></b>
-</p>
+I write scripts to deploy TAK servers, bring data into ATAK, and set up wireless security tools.
 
-Build networks and communications systems you understand, control and can operate anywhere.
+<h2><img src="https://raw.githubusercontent.com/ScriptTactics/.github/main/profile/repositories.svg" width="100%" alt="Code and tools — Repositories"></h2>
 
-**Self-hosted** · **Offline-ready** · **Project-driven** · **Know the why**
+### TAK deployment and data integration
 
-## `_>` What I build
+- **[tak-server-rpm-installer](https://github.com/ScriptTactics/tak-server-rpm-installer)** installs TAK Server from an RPM package.
+- **[ATAK-CoT-Converters](https://github.com/ScriptTactics/ATAK-CoT-Converters)** converts files and live data streams into Cursor on Target (CoT) XML for ATAK.
+- **[FreeTAKServer-RaspberyPi-Install](https://github.com/ScriptTactics/FreeTAKServer-RaspberyPi-Install)** sets up FreeTAKServer on a Raspberry Pi running Ubuntu.
 
-- **Private networks:** Self-hosted infrastructure for offline, air-gapped and portable deployments.
-- **Situational awareness:** TAK Server and ATAK deployments, custom data streams and portable systems built around the Raspberry Pi.
-- **Mesh networking:** Off-grid communications with [OpenMANET](https://openmanet.github.io/docs/) and Wi-Fi HaLow radios.
+### Wireless security
 
-## `_>` Featured guides
+- **[AngryOxide-Scripts](https://github.com/ScriptTactics/AngryOxide-Scripts)** automates AngryOxide installation and configuration.
+- **[PineappleMk7-Scripts](https://github.com/ScriptTactics/PineappleMk7-Scripts)** provides scripts for the WiFi Pineapple Mark VII.
+
+[Browse all repositories →](https://github.com/orgs/ScriptTactics/repositories)
+
+---
 
 <p>
-  <a href="https://scripttactics.com/self-hosted/portable-10-inch-field-rack/"><img src="https://raw.githubusercontent.com/ScriptTactics/.github/main/profile/field-rack.jpg" width="32%" alt="Portable 10-Inch Field Rack with TAK and OpenMANET"></a>
-  <a href="https://scripttactics.com/self-hosted/tak-server-rocky-linux-9/"><img src="https://raw.githubusercontent.com/ScriptTactics/.github/main/profile/tak-rocky-linux.jpg" width="32%" alt="TAK Server 5.8 on Rocky Linux 9"></a>
-  <a href="https://scripttactics.com/self-hosted/atak-offline-maps/"><img src="https://raw.githubusercontent.com/ScriptTactics/.github/main/profile/atak-offline-maps.jpg" width="32%" alt="Hosting Offline Maps for ATAK with TileServer GL"></a>
+  <a href="https://www.youtube.com/@Script_Tactics"><img src="https://raw.githubusercontent.com/ScriptTactics/.github/main/profile/youtube.svg" alt="Watch on YouTube"></a>
+  <a href="https://www.patreon.com/script_tactics"><img src="https://raw.githubusercontent.com/ScriptTactics/.github/main/profile/patreon.svg" alt="Support on Patreon"></a>
 </p>
-
-- [Portable 10-Inch Field Rack with TAK and OpenMANET](https://scripttactics.com/self-hosted/portable-10-inch-field-rack/)
-- [TAK Server 5.8 on Rocky Linux 9](https://scripttactics.com/self-hosted/tak-server-rocky-linux-9/)
-- [Hosting Offline Maps for ATAK with TileServer GL](https://scripttactics.com/self-hosted/atak-offline-maps/)
-
-**[All guides](https://scripttactics.com/blog)**
-
-## `_>` Repositories
-
-| Repository | Function |
-| :-- | :-- |
-| [AngryOxide-Scripts](https://github.com/ScriptTactics/AngryOxide-Scripts) | Install and configure AngryOxide |
-| [FreeTAKServer-RaspberyPi-Install](https://github.com/ScriptTactics/FreeTAKServer-RaspberyPi-Install) | Install FreeTAKServer on a Raspberry Pi with Ubuntu |
-| [PineappleMk7-Scripts](https://github.com/ScriptTactics/PineappleMk7-Scripts) | Scripts for the WiFi Pineapple Mark VII |
-| [ATAK-CoT-Converters](https://github.com/ScriptTactics/ATAK-CoT-Converters) | Convert data streams and files into TAK-compatible XML |
-| [tak-server-rpm-installer](https://github.com/ScriptTactics/tak-server-rpm-installer) | Install TAK Server from an RPM |
-
-## `_>` Languages and tools
-
-`Android` `Angular` `Azure` `Bash` `C#` `Docker` `Git` `HTML5` `Java` `JavaScript` `Jenkins` `Kotlin` `Linux` `Node.js` `Postman` `Python` `Selenium` `Spring` `TypeScript`
