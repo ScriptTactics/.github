@@ -3,10 +3,10 @@
 </p>
 
 <p align="center">
+  <a href="https://scripttactics.com/blog"><img src="https://img.shields.io/badge/Read_the_guides-9be37c?style=for-the-badge" alt="Read the guides"></a>
   <a href="https://www.youtube.com/@Script_Tactics"><img src="https://img.shields.io/badge/Watch_on_YouTube-30362a?style=for-the-badge&logo=youtube&logoColor=9be37c" alt="Watch on YouTube"></a>
-  <a href="https://www.patreon.com/script_tactics"><img src="https://img.shields.io/endpoint.svg?url=https%3A%2F%2Fshieldsio-patreon.vercel.app%2Fapi%3Fusername%3Dscript_tactics%26type%3Dpatrons&style=for-the-badge&logoColor=9be37c&labelColor=14180f&color=30362a" alt="Support on Patreon"></a>
-  <a href="https://github.com/ScriptTactics"><img src="https://img.shields.io/github/stars/ScriptTactics?style=for-the-badge&logo=github&logoColor=9be37c&label=Stars&labelColor=14180f&color=30362a" alt="GitHub stars"></a>
-  <a href="https://github.com/ScriptTactics"><img src="https://img.shields.io/github/followers/ScriptTactics?style=for-the-badge&logo=github&logoColor=9be37c&label=Followers&labelColor=14180f&color=30362a" alt="GitHub followers"></a>
+  <a href="https://www.patreon.com/script_tactics"><img src="https://img.shields.io/badge/Support_on_Patreon-30362a?style=for-the-badge&logo=patreon&logoColor=9be37c" alt="Support on Patreon"></a>
+  <a href="https://github.com/orgs/ScriptTactics/repositories"><img src="https://img.shields.io/github/stars/ScriptTactics?style=for-the-badge&logo=github&logoColor=9be37c&label=Stars&labelColor=14180f&color=30362a" alt="GitHub stars"></a>
 </p>
 
 Build networks and communications systems you understand, control and can operate anywhere.
@@ -21,6 +21,14 @@ Build networks and communications systems you understand, control and can operat
 - **Situational awareness:** TAK Server and ATAK deployments, custom data streams and portable systems built around the Raspberry Pi.
 - **Mesh networking:** Off-grid communications with [OpenMANET](https://openmanet.github.io/docs/) and Wi-Fi HaLow radios.
 
+## `_>` Featured guides
+
+| <a href="https://scripttactics.com/self-hosted/portable-10-inch-field-rack/"><img src="https://raw.githubusercontent.com/ScriptTactics/.github/main/profile/field-rack.jpg" alt="Portable 10-inch field rack guide"></a> | <a href="https://scripttactics.com/self-hosted/tak-server-rocky-linux-9/"><img src="https://raw.githubusercontent.com/ScriptTactics/.github/main/profile/tak-rocky-linux.jpg" alt="TAK Server on Rocky Linux 9 guide"></a> | <a href="https://scripttactics.com/self-hosted/atak-offline-maps/"><img src="https://raw.githubusercontent.com/ScriptTactics/.github/main/profile/atak-offline-maps.jpg" alt="ATAK offline maps guide"></a> |
+| :-- | :-- | :-- |
+| [Portable 10-Inch Field Rack with TAK and OpenMANET](https://scripttactics.com/self-hosted/portable-10-inch-field-rack/) | [TAK Server 5.8 on Rocky Linux 9](https://scripttactics.com/self-hosted/tak-server-rocky-linux-9/) | [Hosting Offline Maps for ATAK with TileServer GL](https://scripttactics.com/self-hosted/atak-offline-maps/) |
+
+[All guides](https://scripttactics.com/blog)
+
 ## `_>` Repositories
 
 | Repository | Function |
@@ -31,6 +39,4 @@ Build networks and communications systems you understand, control and can operat
 | [ATAK-CoT-Converters](https://github.com/ScriptTactics/ATAK-CoT-Converters) | Convert data streams and files into TAK-compatible XML |
 | [tak-server-rpm-installer](https://github.com/ScriptTactics/tak-server-rpm-installer) | Install TAK Server from an RPM |
 
-## `_>` Languages and tools
-
-`Android` `Angular` `Azure` `Bash` `C#` `Docker` `Git` `HTML5` `Java` `JavaScript` `Jenkins` `Kotlin` `Linux` `Node.js` `Postman` `Python` `Selenium` `Spring` `TypeScript`
+[All repositories](https://github.com/orgs/ScriptTactics/repositories)
